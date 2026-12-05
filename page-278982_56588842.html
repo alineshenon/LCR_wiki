@@ -1,0 +1,105 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file: 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Tomb Raider I. Подробности разработки от Пола Дугласа, 3 · LaraCroft.Ru</title><link rel="stylesheet" href="wiki.css"></head>
+<body><nav aria-label="Навигация"><a href="index.html">Оглавление</a><a href="pages.html">Все сохранённые страницы</a><a href="missing.html">Пропуски в копии</a></nav>
+<main><h1>Tomb Raider I. Подробности разработки от Пола Дугласа, 3</h1><div class="wk_text">
+      <table cellpadding="0" cellspacing="0" class="wk_table wk_table_no_border wk_table_no_margin"><tbody><tr><td class="wk_cell_no_padding"><center><a class="wk_photo_no_padding" title="www.laracroft.ru" href="https://vk.ru/away.php?to=http%3A%2F%2Fwww.laracroft.ru"><img alt="www.laracroft.ru" title="www.laracroft.ru" src="media/XdgkH37y2rE.jpg" style="width:604px; height:95px;" width="604" height="95" loading="lazy"></a><a class="wk_photo_no_padding" title="Новости LaraCroft.Ru" href="page-278982_6664.html"><img alt="Новости LaraCroft.Ru" title="Новости LaraCroft.Ru" src="media/T_IrjLZigXI.jpg" style="width:604px; height:32px;" width="604" height="32" loading="lazy"></a><a class="wk_photo_no_padding" title="Статьи LaraCroft.Ru" href="page-278982_44395362.html"><img alt="Статьи LaraCroft.Ru" title="Статьи LaraCroft.Ru" src="media/xnSuSKfM8ls.jpg" style="width:604px; height:32px;" width="604" height="32" loading="lazy"></a><a class="wk_photo_no_padding" title="Ссылки LaraCroft.Ru" href="page-278982_48588162.html"><img alt="Ссылки LaraCroft.Ru" title="Ссылки LaraCroft.Ru" src="media/fQgdjX6guH4.jpg" style="width:604px; height:43px;" width="604" height="43" loading="lazy"></a></center><center><a class="wk_photo_no_padding" title="Игры от Core Design" href="page-278982_44469655.html"><img alt="Игры от Core Design" title="Игры от Core Design" src="media/m_1a776f0e.jpg" style="width:92px;" width="92" loading="lazy"></a><a class="wk_photo_no_padding" title="Фильмы" href="page-278982_34836923.html"><img alt="Фильмы" title="Фильмы" src="media/m_24a1b40c.jpg" style="width:84px;" width="84" loading="lazy"></a><a class="wk_photo_no_padding" title="Look-A-Likes" href="page-278982_34809466.html"><img alt="Look-A-Likes" title="Look-A-Likes" src="media/m_89112161.jpg" style="width:83px;" width="83" loading="lazy"></a><a class="wk_photo_no_padding" title="Творчество" href="page-278982_34870653.html"><img alt="Творчество" title="Творчество" src="media/m_f019ed9a.jpg" style="width:84px;" width="84" loading="lazy"></a><a class="wk_photo_no_padding" title="Комиксы  о TOMB RAIDER" href="page-278982_34941241.html"><img alt="Комиксы  о TOMB RAIDER" title="Комиксы  о TOMB RAIDER" src="media/m_622e45ab.jpg" style="width:84px;" width="84" loading="lazy"></a><a class="wk_photo_no_padding" title="Разное" href="page-278982_34836218.html"><img alt="Разное" title="Разное" src="media/m_fdf612de.jpg" style="width:83px;" width="83" loading="lazy"></a><a class="wk_photo_no_padding" title="Каталог тем" href="page-278982_34941371.html"><img alt="Каталог тем" title="Каталог тем" src="media/m_65b61565.jpg" style="width:94px;" width="94" loading="lazy"></a></center><br>
+ </td></tr><tr><td class="wk_cell_no_padding"><center><b><a href="page-278982_55987432.html">TOMB RAIDER I</a><br>
+Подробности разработки от Пола Дугласа</b></center><br>
+<center><a href="page-278982_56588840.html">1</a> <b><span class="wk_gray">·</span></b> <a href="page-278982_56588841.html">2</a> <b><span class="wk_gray">·</span></b> <b><a>3</a></b></center><br>
+ <table cellpadding="0" cellspacing="0" class="wk_table wk_table_no_border"><tbody><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_457274471"><img alt="" title="" src="media/l5_SjhWZdhg.jpg" style="width:600px; height:337px;" width="600" height="337" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>В Tomb Raider 1 вам впервые пришлось работать с полигонами, так? В период с 94 по 96 годы велись какие-то свои разработки, которые сделали возможным создание такой игры с нуля, например, графические API и т. д., или вы знали еще на этапе 1.0, что технология уже существует, и вам просто нужно было время, чтобы ее освоить?</b><br>
+<br>
+ Весь код написан с нуля. Мы ориентировались на возможности Saturn и PlayStation для отрисовки трёхмерного изображения, однако для запуска игры на ПК использовался программный рендеринг <span class="wk_gray">(процесс построения изображения без помощи GPU - прим. переводчика)</span>, что было подобно тому, как это происходило на PS1 (вычисления с фиксированной запятой, использование текстурного атласа, отсутствие Z-буферизации). Разрабатывая версию для Saturn, мы могли использовать только четырехугольники, так что это было ещё одним ограничением.<br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_335360839"><img alt="" title="" src="media/Lhx6tK_cEfY.jpg" style="width:290px; height:217px;" width="290" height="217" loading="lazy"></a><a class="wk_photo" title="" href="https://vk.ru/photo-278982_335360841"><img alt="" title="" src="media/6EcOuN8pBiI.jpg" style="width:290px; height:217px;" width="290" height="217" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>Как осуществлялся менеджмент Tomb Raider 1? Какие успехи на этапах развития доказывали жизнеспособность команды? Кажется, что все было довольно циклично и гибко, но по мере появления сиквелов процесс стал более стандартизированным, как на фабрике.</b><br>
+<br>
+ Отрадно было наблюдать, как Лара начала выполнять базовые движения, а уровни стали выглядеть намного лучше, и перестали быть похожи на коробки. Однако, чтобы добраться до этого момента, потребовалось много времени — пришлось создать инструменты и много экспериментировать с игровым кодом, анимациями и уровнями.<br>
+<br>
+ <b>Информация о бюджете разработки:</b><br>
+<br>
+ Бюджет разработки самой первой игры Tomb Raider составил 440 тысяч фунтов стерлингов. На сегодняшние деньги это 825 тысяч фунтов стерлингов, или в долларах США - чуть более 1 миллиона долларов. В наши дни производство AAA-игр обходится намного дороже: бюджет Shadow of the Tomb Raider, как сообщается, составлял от 75 до 100 миллионов долларов.<br>
+<br>
+ <b>Между версиями для PS и ПК существует множество различий. Больше всего меня волнует, что версия для PS имеет соотношение сторон 16:10, но сжата до 4:3. Это сделано намеренно?</b><br>
+<br>
+ К сожалению, мы не скомпенсировали различия в соотношении сторон пикселей для разных версий. Например, ПК имеет разрешение 320x200 (16:10) и 640x480 (4:3) на мониторе 4:3. Разрешения NTSC и PAL для консолей также различаются по оси Y. Это очень часто встречается в играх того времени.<br>
+<br>
+ <b>Мы знаем, что Sony не понравилась первая версия Tomb Raider. Каковы различия между этой отвергнутой версией и окончательной версией?</b><br>
+<br>
+ Да, первый раз Sony нам отказали в утверждении концепции. Мы подали заявку слишком рано, ограничившись лишь кратким описанием сюжета и одним абзацем, описывающим геймплей. И только когда у нас был работающий прототип кода, людям стало хоть что-то понятно.<br>
+<br>
+ <b>На самом деле у меня очень конкретный вопрос о разработке Tomb Raider I /Tomb Raider II для PSX. Как достигаются эффекты дифракции/отражения на кристаллах (TRI) и различных ловушках с лезвиями (TRII — конец первого уровня, доспехи на третьем уровне)? И кто за них отвечал?</b><br>
+<br>
+ Для создания этого эффекта, завязанном на проецировании карты окружения, пришлось прибегнуть к хакерскому приёму. Вместо того, чтобы использовать отражения окружающей среды для наложения на объект, эффект применялся только к прямоугольной области <span class="wk_gray">(видимой игроку - прим. переводчика)</span> буфера экрана. С технической точки зрения такой подход хоть и ошибочен, но довольно лаконичен - это лишь один из примеров того, как раньше можно было хакнуть демо/игровой код. В TRI мы использовали этот эффект для кристаллов сохранения и превращения Лары в золото. Не уверен насчет TRII. Вероятно, это дело рук Эндрю Хоу.<br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_457277728"><img alt="" title="" src="media/m44rdwaegS8.jpg" style="width:600px; height:446px;" width="600" height="446" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>Основан ли оригинальный движок Tomb Raider, частично или полностью, на каком-либо другом существовавшем в то время игровом движке (например, Doom) или же он был построен полностью с нуля? Некоторые игры, такие как Doom, используют файлы .WAD, и хотя формат отличается, есть предположение, что они могут быть связаны.</b><br>
+<br>
+ В основном он был создан с нуля, но отчасти своим происхождением он обязан 3D-коду, который я написал для Amiga в начале 90-х. В то время почти каждый создавал свою собственную технологию. Расширения файлов, такие как .WAD, .PAK и т. д., обычно использовались в архивах активов для совершенно несвязанных движков.<br>
+<br>
+ <b>Насколько в Tomb Raider I продвинулся (если продвинулся) в разработке отсутствующий 9-й уровень?</b><br>
+<br>
+ Кажется, я помню, что «Место хранения»/«Святилище Наследия» (Resting Place/Sanctuary of the Scion) планировалось на бумаге как часть более крупного уровня (уровень 9), но из-за нехватки времени его перенесли в Египет.<br>
+<br>
+ <b>Несколько фактов о технической демо 1995 года:</b><br>
+<br>
+ В этих ранних исполняемых файлах есть несколько референсов на скрытые объекты, о которых кто-то спрашивал. «Алозавром» был аллозавр – по сути, маленький тираннозавр. «Змею» забросили, так как она выглядела не очень и плохо двигалась.<br>
+<br>
+ К сожалению, в этой демонстрации их невозможно посмотреть — эти референсы представляют собой просто неиспользуемые строки в исполняемом файле, оставшиеся от еще более старых сборок.<br>
+<br>
+ </td></tr><tr><td><center><span><a class="wk_inline_video" href="https://vk.ru/video-278982_456239785" style="max-width: 600px; max-height: 340px; " aria-label="Смотреть видео в ВК"><div class="video_play_inline"></div><div class="wk_inline_play_img"><img src="media/clMVF_LgD-M.jpg" loading="lazy"></div><span class="video-caption">Смотреть видео в ВК</span></a></span></center> </td></tr><tr><td><br>
+<b>Тираннозавр в Tomb Raider на самом деле — тираннозавр или аллозавр?</b><br>
+<br>
+ Он определенно начинался как аллозавр. Хотя все, кто его видел, называли его тираннозавром, и в конечном итоге он им и стал.<br>
+<br>
+ Насколько помню, сделать аллозавра мы решили под влиянием «Миллиона лет до нашей эры» и «Затерянного мира» Конана Дойля.<br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_457266315"><img alt="" title="" src="media/eY3XHh7Epuc.jpg" style="width:600px; height:463px;" width="600" height="463" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>Другой динозавр изначально был задуман как велоцираптор, наподобие тех, что в «Парке Юрского периода»?</b><br>
+<br>
+ Я думаю, что есть некоторые ранние концепт-арты спинозавра и сегнозавра, но они так и не были созданы для игры. Кажется, эти рапторы появились позже, когда нам понадобился динозавр поменьше.<br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_457266317"><img alt="" title="" src="media/7JGy8Umdyu0.jpg" style="width:290px; height:224px;" width="290" height="224" loading="lazy"></a><a class="wk_photo" title="" href="https://vk.ru/photo-278982_457266316"><img alt="" title="" src="media/AT9mtF06LTY.jpg" style="width:290px; height:224px;" width="290" height="224" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>Что касается Затерянной долины, то место, где обитали динозавры, было пещерой (в стиле «Путешествие к центру Земли») или открытыми джунглями? Было ли небо черным из-за технических ограничений?</b><br>
+<br>
+ Это место должно было быть снаружи, в темноте, это долина с джунглями. Но с помощью игрового движка можно было делать только интерьеры/комнаты (у нас не было времени добавлять скайбоксы, хотя они были запланированы), поэтому это было реализовано как внутреннее пространство с черным потолком.<br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_457264349"><img alt="" title="" src="media/m8URZbaBHjQ.jpg" style="width:600px; height:337px;" width="600" height="337" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>Я заметил, что вы и Питер Коннели были упомянуты в разделе «Особая благодарность» в титрах <a href="page-278982_56577715.html">Tomb Raider I-III Remastered</a>. Кто-нибудь из оригинальной команды разработчиков участвовал в самом процессе или хотя бы был в курсе этапов разработки?</b><br>
+<br>
+ В конце 2022 года со мной связались из Aspyr, и все праздничные выходные я разгребал старые дискеты и zip-диски, чтобы найти и отправить им исходный код и ассеты, которые у меня были. К сожалению, нам не удалось найти исходные файлы для видеороликов. После этого они просто приступили к работе.<br>
+<br>
+ <b>О Ларе Крофт и Жаклин Натла, в стиле манга: как они хотели, чтобы вы это реализовали? Изменили модели или ролики, чтобы они были более «анимешными»?</b><br>
+<br>
+ На довольно позднем этапе разработки Tomb Raider I Виктор (издатель Core в Японии) решил, что западный дизайн персонажей там не приживется. Поэтому они отправили нам по факсу некоторые свои собственные наработки дизайна, которые мы не реализовали. Этот рисунок из японского руководства — (возможно) всё, что от них осталось...<br>
+<br>
+ Я думаю, они просто предполагали, что изменение всех моделей займет всего несколько дней. Это было на заре 3D... Все началось с просьбы изменить все внутриигровые модели и модели в кат-сценах. Затем просто в игре. Затем только Лару. Потом только голову Лары...<br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_335360906"><img alt="" title="" src="media/Di6e2W1qpE8.jpg" style="width:225px; height:312px;" width="225" height="312" loading="lazy"></a><a class="wk_photo" title="" href="https://vk.ru/photo-278982_335360903"><img alt="" title="" src="media/IAArwpLp0LY.jpg" style="width:355px; height:312px;" width="355" height="312" loading="lazy"></a></center> </th></tr><tr><td><br>
+<b>Нам нужно знать, что правда, а что нет, прямо сейчас!</b><br>
+<br>
+ 
+<ul class="listing">
+<li><span class="l">Из телефонной книги появилась только фамилия «Крофт». Следовательно, «настоящей Лары Крофт» где-то там нет. <br>
+ </span></li>
+<li><span class="l">Особняк не был создан по мотивам офиса Core Design — это собирательный образ георгианских усадеб с изображений из книги.<br>
+ </span></li>
+<li><span class="l">Sony Europe действительно одобрила наш концепт очень рано. Согласно номеру в каталоге — SLES-00024, это всего 24-е одобрение концепции стороннего разработчика. Sony US отклонила его, поскольку в заявке не было достаточно документации, а не из-за того, что игра «слишком взрослая».<br>
+ </span></li>
+<li><span class="l">Когда я начинал работу в Core, в концепции описывалась неназванная женщина, бегающая по подземелью и стреляющая во все подряд, и было название «Tomb Raider», всего на этом этапе, вероятно, было 3 или 4 наброска. Вот и все. Никаких мужчин. И никакого выбора игры за мужчину/женщину.<br>
+Возможно, эти идеи в какой-то момент были в голове Тоби, но их не было ни на бумаге, ни в первом представлении/игровом документе, который мы сделали. (Eidos действительно хотела, чтобы мы сделали выбор пола персонажа после того, как они подключились в работу в мае 1996 года, но это совсем другая история).<br>
+ </span></li>
+<li><span class="l">Разработка на полный день началась в конце 1994 года. До этого Тоби заканчивал работу над BC Racers, а я помогал в различных проектах и занимался исследованиями и разработками. Примерно к маю 1995 года команда выросла до 6 человек.<br>
+ </span></li>
+<li><span class="l">Sega Saturn не была ведущей платформой, все три версии разрабатывались одновременно. Период эксклюзивности Sega в Европе был согласован ближе к концу разработки — примерно летом 1996 года.<br>
+ </span></li>
+<li><span class="l">У Лары нет второго имени в Tomb Raider I. </span></li>
+</ul><br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_264324864"><span class="missing-image">Изображение отсутствует</span></a></center> </th></tr></tbody></table> <br>
+<center><a href="page-278982_56588840.html">1</a> <b><span class="wk_gray">·</span></b> <a href="page-278982_56588841.html">2</a> <b><span class="wk_gray">·</span></b> <b><a>3</a></b></center> </td></tr></tbody></table> <br>
+<center><span class="wk_gray"><a class="wk_ext_link" href="https://core-design.com/article117.html">Источник</a>. Перевод LaraCroft.Ru.<br>
+Copyright © 2006-2024 <b>LaraCroft.Ru</b> All rights reserved.</span></center> 
+    </div>
+  <p class="source"><a href="https://vk.ru/page-278982_56588842">Оригинал в ВК</a></p></main></body></html>
