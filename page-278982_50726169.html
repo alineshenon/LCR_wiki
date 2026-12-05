@@ -1,0 +1,83 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'self' file: 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Блог разработчиков RotTR. Физически корректный рендеринг и пост-эффекты · LaraCroft.Ru</title><link rel="stylesheet" href="wiki.css"></head>
+<body><nav aria-label="Навигация"><a href="index.html">Оглавление</a><a href="pages.html">Все сохранённые страницы</a><a href="missing.html">Пропуски в копии</a></nav>
+<main><h1>Блог разработчиков RotTR. Физически корректный рендеринг и пост-эффекты</h1><div class="wk_text">
+      <table cellpadding="0" cellspacing="0" class="wk_table wk_table_no_border wk_table_no_margin"><tbody><tr><td class="wk_cell_no_padding"><center><a class="wk_photo_no_padding" title="www.laracroft.ru" href="https://vk.ru/away.php?to=http%3A%2F%2Fwww.laracroft.ru"><img alt="www.laracroft.ru" title="www.laracroft.ru" src="media/GL6yqV-U8uM.jpg" style="width:604px; height:95px;" width="604" height="95" loading="lazy"></a><a class="wk_photo_no_padding" title="Новости LaraCroft.Ru" href="page-278982_6664.html"><img alt="Новости LaraCroft.Ru" title="Новости LaraCroft.Ru" src="media/liUXtShjH88.jpg" style="width:604px; height:32px;" width="604" height="32" loading="lazy"></a><a class="wk_photo_no_padding" title="Статьи LaraCroft.Ru" href="page-278982_44395362.html"><img alt="Статьи LaraCroft.Ru" title="Статьи LaraCroft.Ru" src="media/B_DeeOsZAOk.jpg" style="width:604px; height:32px;" width="604" height="32" loading="lazy"></a><a class="wk_photo_no_padding" title="Ссылки LaraCroft.Ru" href="page-278982_48588162.html"><img alt="Ссылки LaraCroft.Ru" title="Ссылки LaraCroft.Ru" src="media/eXwIIwvCjbQ.jpg" style="width:604px; height:43px;" width="604" height="43" loading="lazy"></a></center><center><a class="wk_photo_no_padding" title="Официальные игры серии" href="page-278982_34937661.html"><img alt="Официальные игры серии" title="Официальные игры серии" src="media/m_1c37a67f.jpg" style="width:92px;" width="92" loading="lazy"></a><a class="wk_photo_no_padding" title="Фильмы" href="page-278982_34836923.html"><img alt="Фильмы" title="Фильмы" src="media/m_24a1b40c.jpg" style="width:84px;" width="84" loading="lazy"></a><a class="wk_photo_no_padding" title="Look-A-Likes" href="page-278982_34809466.html"><img alt="Look-A-Likes" title="Look-A-Likes" src="media/m_89112161.jpg" style="width:83px;" width="83" loading="lazy"></a><a class="wk_photo_no_padding" title="Творчество" href="page-278982_34870653.html"><img alt="Творчество" title="Творчество" src="media/m_f019ed9a.jpg" style="width:84px;" width="84" loading="lazy"></a><a class="wk_photo_no_padding" title="Комиксы  о TOMB RAIDER" href="page-278982_34941241.html"><img alt="Комиксы  о TOMB RAIDER" title="Комиксы  о TOMB RAIDER" src="media/m_622e45ab.jpg" style="width:84px;" width="84" loading="lazy"></a><a class="wk_photo_no_padding" title="Разное" href="page-278982_34836218.html"><img alt="Разное" title="Разное" src="media/m_fdf612de.jpg" style="width:83px;" width="83" loading="lazy"></a><a class="wk_photo_no_padding" title="Каталог тем" href="page-278982_34941371.html"><img alt="Каталог тем" title="Каталог тем" src="media/m_65b61565.jpg" style="width:94px;" width="94" loading="lazy"></a></center><br>
+<center><b><a href="page-278982_51435542.html">БЛОГ РАЗРАБОТЧИКОВ ROTTR</a></b></center> </td></tr><tr><td class="wk_cell_no_padding"> <table cellpadding="0" cellspacing="0" class="wk_table wk_table_no_border wk_table_no_margin"><tbody><tr><td><br>
+<center><b>Физически корректный рендеринг и пост-эффекты.</b><br>
+<br>
+ <u>Майк Оливер</u> (Mike Oliver) – технический арт-директор </center> <br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_381778188"><img alt="" title="" src="media/ea27eIx34h8.jpg" style="width:570px; height:320px;" width="570" height="320" loading="lazy"></a></center> </th></tr><tr><td><br>
+ Одной из главных задач в <b>Rise of the Tomb Raider</b> было создать богатое, правдоподобное окружение, которое основано на реальности. Окружение, в котором игроки чувствуют личную связь с Ларой и ее приключением. Это очень сложная задача из-за ограничений игровой среды и постоянно меняющегося мира. Физически корректный рендеринг и пост-эффекты очень помогают в решении этой задачи. <br>
+<br>
+ Физически корректный рендеринг – относительно новая технология в видео играх, но она широко применяется в кинопроизводстве многие годы. Она позволяет художникам точно имитировать материалы реального мира и условия освещения. Поверхности достоверно отражают и преломляют свет, основываясь на свои свойства поглощения и рассеивания. В целом они выглядят и ведут себя более реалистично и естественно. Правильное освещение достигается с помощью изображений, которые имитируют реальные условия освещения. Совмещение этих технологий очень помогает в создании правдоподобного и реалистичного окружения. <br>
+<br>
+ Пост-эффекты также играют важную роль в создании правдоподобного мира. Это фильтры, которые применяются к миру и придают финальный вид и целостность. <br>
+<br>
+ Ниже список часто используемых технологий и эффектов в Rise of the Tomb Raider. <br>
+<br>
+<br>
+ <b>ОСВЕЩЕНИЕ ПО КЛЮЧЕВЫМ ИЗОБРАЖЕНИЯМ</b> <br>
+<br>
+ Освещение по ключевым изображениям – технология, когда световая информация заложена в текстуру, так называемый "зонд". "Зонды" проектируют световую информацию на окружающую область, имитируя реалистичные условия освещения. Ниже пример комнаты, освещенной только прямым светом (слева), и та же комната, но с примененным световым зондом (справа). Эта техника позволяет художнику создавать сцены с меньшим количеством света, в то же время увеличивается возможность изменять условия и повышается качество. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773193"><img alt="" title="" src="media/wHVfyGezJq0.jpg" style="width:570px; height:170px;" width="570" height="170" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>ФИЗИЧЕСКИ КОРРЕКТНЫЕ МАТЕРИАЛЫ </b> <br>
+<br>
+ Чтобы извлечь пользу из новой модели освещения по ключевым изображениям, использованной в Rise of the Tomb Raider, мы также внесли корректировки в работу с материалами для поддержания физически корректных материалов. Физически корректные материалы позволяют более точно и естественно передавать поверхности, которые сохраняют свои свойства в различных условиях освещения. Эти материалы состоят из 3 частей. Альбедо, резкость и отражение. Альбедо определяет интенсивность цвета на поверхности. Отражение отвечает за металлические свойства поверхности, а резкость – сколько отраженного света рассеивается. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773197"><img alt="" title="" src="media/5Rkn6DVmovY.jpg" style="width:570px; height:81px;" width="570" height="81" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>СПЕЦЭФФЕКТЫ</b> <br>
+<br>
+ Наряду с работой физически корректного рендеринга, мы добавили и улучшили число эффектов постобработки. Эффекты постобработки – завершающие штрихи, которые художники применяют к сцене, чтобы соединить все элементы. Они в значительной мере отвечают за вид и восприятие Rise of the Tomb Raider. <br>
+<br>
+ <b>ЦВЕТОКОРРЕКЦИЯ</b> <br>
+<br>
+ Цветокоррекция – пост-эффект, повсеместно используемый в Rise of theTomb Raider. Цветокоррекция позволяет художникам внести корректировки в готовые отрендеренные изображения, например, изменить яркость, насыщенность, контраст и перераспределение цветов. Этот эффект достигается с помощью "таблицы преобразования". Таблица преобразования представляет собой текстуру 256x16 которая содержит всю информацию об изменениях цвета. Это очень мощная функция в Rise of the Tomb Raider, потому что она является финальным штрихом, задающим настроение, повествование и эмоциональное состояние в уровне. <br>
+<br>
+ Ниже несколько вариаций того, что можно достичь с помощью цветокоррекции. Таблица преобразования слева – рендер из игры без применения цветокоррекции. А справа – используемая в данном конкретном уровне таблица преобразования. Теплые и фантазийный таблицы преобразования ниже еще один пример того, как можно легко изменить тон и настроение местности. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773200"><img alt="" title="" src="media/AxtNbmR23Ss.jpg" style="width:570px; height:323px;" width="570" height="323" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>АДАПТИВНАЯ ТОНАЛЬНАЯ КОМПРЕССИЯ</b> <br>
+<br>
+ Адаптивная тональная компрессия – еще одна технология в современных видеоиграх, которая появилась благодаря физически корректному рендерингу. Сцены теперь освещаются в HDR, это означает, что они могут быть исключительно яркими. <br>
+<br>
+ Телевидение, как и наши глаза, не может визуализировать такой световой диапозон без корректировки. Адаптивная тональная компрессия автоматически переносит этот широкий диапазон света в диапазон, который могут передать мониторы. В Rise of the Tomb Raider это больше всего видно при смене яркости, когда вы выходите из темной местности на свет. Освещение ведет себя так, как если бы вы смотрели на все своими глазами. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773204"><img alt="" title="" src="media/z9yab60YqQw.jpg" style="width:570px; height:80px;" width="570" height="80" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>ПРЕГРАЖДЕНИЕ ОКРУЖАЮЩЕГО СВЕТА В ЭКРАННОМ ПРОСТРАНСТВЕ</b> <br>
+<br>
+ Рассеянное затенение – технология рендеринга, используемая для расчета доли пространства, на которое влияет рассеянный свет. Области, на которые он действует меньше, более темные и затемненные. В мире Rise of the Tomb Raider рассеянное затенение играет очень важную роль, потому что оно помогает интегрировать объекты в окружение и делает их более реальными. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773205"><img alt="" title="" src="media/y3LGG0cztRU.jpg" style="width:570px; height:106px;" width="570" height="106" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>РАЗМЫТИЕ В ДВИЖЕНИИ</b> <br>
+<br>
+ Размытие в движении – пост-эффект, часто используемый в Rise of the Tomb Raider. Так как большая часть геймплея сосредоточена на исследовании и перемещении, мы использовали размытие в движении, чтобы помочь создать правдоподобное окружение, создавая ощущение скорости, непрерывности движения и целостности. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773208"><img alt="" title="" src="media/WWTqZgjl_y0.jpg" style="width:570px; height:160px;" width="570" height="160" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>ГЛУБИНА ПОЛЯ ЗРЕНИЯ</b> <br>
+<br>
+ Глубина поля зрения – диапазон между ближайшей и дальней точками, который находится в фокусе. В Rise of the Tomb Raider мы используем глубину поля зрения, чтобы разделить элементы переднего плана и фона, а также обратить внимание игрока на ключевые области. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773211"><img alt="" title="" src="media/9aaGgVqLlzI.jpg" style="width:570px; height:320px;" width="570" height="320" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>ОТРАЖЕНИЯ В ЭКРАННОМ ПРОСТРАНСТВЕ </b> <br>
+<br>
+ Отражения в экранном пространстве – еще одна новая функция, добавленная в Rise of the Tomb Raider. Это мало затратный способ отражать окружение, которое помогает интегрировать Лару в среду и создать правдоподобный мир. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773216"><img alt="" title="" src="media/oSXm7keH8CU.jpg" style="width:570px; height:160px;" width="570" height="160" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>ЭКРАННЫЕ БЛИКИ</b> <br>
+<br>
+ Экранные блики – едва различимая функция, которую мы используем во всей игре. Блики появляются на грязи на линзе камеры, во время разных условий освещения, обычно это маленькие частицы пыли или капли. Мы используем эту технологию для улучшения общей атмосферы и ощущений в Rise of the Tomb Raider. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773217"><img alt="" title="" src="media/Xsoq1tZ2Uzc.jpg" style="width:570px; height:160px;" width="570" height="160" loading="lazy"></a></center> </th></tr><tr><td><br>
+ <b>ОБЪЕМНОЕ ОСВЕЩЕНИЕ </b> <br>
+<br>
+ Объемное освещение – 3D эффект, который имитирует лучи света в окружении, такие как свет, проходящий через окно. Он помогает создать правдоподобную атмосферу, с которой взаимодействует персонаж. К тому же, это отличный механизм повествования, который используется для указания игроку на интересные места. <br>
+<br>
+ </td></tr><tr><th><center><a class="wk_photo" title="" href="https://vk.ru/photo-278982_385773218"><img alt="" title="" src="media/VMEyRHLZxAs.jpg" style="width:570px; height:320px;" width="570" height="320" loading="lazy"></a></center> </th></tr></tbody></table> </td></tr></tbody></table> <br>
+<hr><table cellpadding="0" cellspacing="0" class="wk_table wk_table_no_border wk_table_no_margin"><tbody><tr><td><center><span class="wk_gray"><a class="wk_ext_link" href="http://tombraider.tumblr.com/post/131652404185/dev-blog-physically-based-rendering-and-post">Источник</a>. Перевод: <a class="wk_vk_link" href="https://vk.com/tanyamashukova">Таня Машукова</a>. <br>
+Copyright © 2006-2015 <b>LaraCroft.Ru</b> All rights reserved.</span></center> </td></tr></tbody></table> 
+    </div>
+  <p class="source"><a href="https://vk.ru/page-278982_50726169">Оригинал в ВК</a></p></main></body></html>
