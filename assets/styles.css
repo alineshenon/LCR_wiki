@@ -105,12 +105,6 @@ hr {
 
 
 
-.wk_text {
-  max-width: 730px; /* Вмещает даже широкие таблицы на 4 колонки */
-  margin-left: auto;
-  margin-right: auto;
-  overflow-x: visible; /* Убираем обрезку правого края */
-}
 
 
 
