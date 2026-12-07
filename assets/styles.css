@@ -319,3 +319,11 @@ li sub {
 ol li::marker {
   color: inherit !important;
 }
+
+
+
+@media (max-width: 768px) {
+  /* 1. Делаем отступы по бокам на телефоне поменьше, чтобы контенту было больше места */
+  main {
+    padding: 16px 10px;
+  }
